@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* LIGHT MODE (default) */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:blanchedalmond;
+    padding: 20px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 500px;
+    background-color: beige;
+    padding: 25px;
+    border-radius: 8px;
+    
+}
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid violet;
+    border-radius: 4px;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: black;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color:blueviolet;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: black;
+}
+
+.text {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.text a {
+    color: darkblue;
+    text-decoration: none;
+}
+
+.text a:hover {
+    text-decoration: underline;
+}
+
+/* DARK MODE */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: black;
+    }
+
+    .login-box {
+        background-color: violet;
+    }
+
+    .login-box h2,
+    .input-group label,
+    .text {
+        color:bisque;
+    }
+
+    .input-group input {
+        background-color:burlywood;
+        border: 1px solid brown;
+        color: wheat;
+    }
+
+    .input-group input::placeholder {
+        color: whitesmoke;
+    }
+
+    button {
+        background-color: whitesmoke;
+        color: grey;
+    }
+
+    button:hover {
+        background-color: whitesmoke;
+    }
+
+    .text a {
+        color: grey;
+    }
+}
+
+/* SMALL SCREENS */
+@media (max-width: 400px) {
+    .login-box {
+        padding: 20px;
+    }
+}
